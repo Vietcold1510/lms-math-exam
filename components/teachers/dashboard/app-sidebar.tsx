@@ -8,12 +8,14 @@ import {
   IconLayoutGrid,
   IconTestPipe,
   IconClipboardList,
-  IconBrain,
-  IconDatabase,
   IconMessageChatbot,
   IconSettings,
   IconHelp,
   IconInnerShadowTop,
+  IconBooks,
+  IconSparkles,
+  IconSettingsAutomation,
+  IconHistory,
 } from "@tabler/icons-react";
 
 import { NavDocuments } from "@/components/teachers/dashboard/nav-documents";
@@ -39,6 +41,11 @@ const navMain = [
     title: "Dashboard",
     url: "/teachers/dashboard",
     icon: IconDashboard,
+  },
+  {
+    title: "Subjects",
+    url: "/teachers/subjects",
+    icon: IconBooks,
   },
   {
     title: "Classes",
@@ -70,14 +77,19 @@ const navAiContent = [
     icon: IconMessageChatbot,
   },
   {
-    name: "AI Syllabus",
-    url: "/teachers/ai/syllabus",
-    icon: IconBrain,
+    name: "Quiz Generator",
+    url: "/teachers/ai/quiz",
+    icon: IconSparkles,
   },
   {
-    name: "Question Bank",
-    url: "/teachers/ai/questions",
-    icon: IconDatabase,
+    name: "AI Config",
+    url: "/teachers/ai/config",
+    icon: IconSettingsAutomation,
+  },
+  {
+    name: "AI Logs",
+    url: "/teachers/ai/logs",
+    icon: IconHistory,
   },
 ];
 
@@ -162,7 +174,7 @@ export function AppSidebar({
               >
                 <Link href="/teachers/dashboard">
                   <IconInnerShadowTop className="size-5!" />
-                  <span className="text-base font-semibold">LMS Math Exam</span>
+                  <span className="text-base font-semibold">LMS Math</span>
                 </Link>
               </SidebarMenuButton>
             )}
