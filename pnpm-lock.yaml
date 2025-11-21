@@ -101,8 +101,6 @@ importers:
       '@radix-ui/react-tooltip':
         specifier: ^1.2.8
         version: 1.2.8(@types/react-dom@19.2.3(@types/react@19.2.5))(@types/react@19.2.5)(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
-<<<<<<< HEAD
-=======
       '@tabler/icons-react':
         specifier: ^3.35.0
         version: 3.35.0(react@19.2.0)
@@ -118,7 +116,6 @@ importers:
       '@tanstack/react-table':
         specifier: ^8.21.3
         version: 8.21.3(react-dom@19.2.0(react@19.2.0))(react@19.2.0)
->>>>>>> 422a750b5d84bccd829a2794f4646f4232148cd7
       axios:
         specifier: ^1.13.2
         version: 1.13.2
@@ -2177,13 +2174,8 @@ packages:
     resolution: {integrity: sha512-dKx12eRCVIzqCxFGplyFKJMPvLEWgmNtUrpTiJIR5u97zEhRG8ySrtboPHZXx7daLxQVrl643cTzbab2tkQjxg==}
     engines: {node: '>= 0.4'}
 
-<<<<<<< HEAD
-  form-data@4.0.4:
-    resolution: {integrity: sha512-KrGhL9Q4zjj0kiUt5OO4Mr/A/jlI2jDYs5eHBpYHPcBEVSiipAvn2Ko2HnPe20rmcuuvMHNdZFp+4IlGTMF0Ow==}
-=======
   form-data@4.0.5:
     resolution: {integrity: sha512-8RipRLol37bNs2bhoV67fiTEvdTrbMUYcFTiy3+wuuOnUog2QBHCZWXDRijWQfAkhBj2Uf5UnVaiWwA5vdd82w==}
->>>>>>> 422a750b5d84bccd829a2794f4646f4232148cd7
     engines: {node: '>= 6'}
 
   function-bind@1.1.2:
@@ -4728,11 +4720,7 @@ snapshots:
   axios@1.13.2:
     dependencies:
       follow-redirects: 1.15.11
-<<<<<<< HEAD
-      form-data: 4.0.4
-=======
       form-data: 4.0.5
->>>>>>> 422a750b5d84bccd829a2794f4646f4232148cd7
       proxy-from-env: 1.1.0
     transitivePeerDependencies:
       - debug
@@ -5328,11 +5316,7 @@ snapshots:
     dependencies:
       is-callable: 1.2.7
 
-<<<<<<< HEAD
-  form-data@4.0.4:
-=======
   form-data@4.0.5:
->>>>>>> 422a750b5d84bccd829a2794f4646f4232148cd7
     dependencies:
       asynckit: 0.4.0
       combined-stream: 1.0.8
